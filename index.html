@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zion Tours (ZionNica) - Nicaragua Expat Consulting & Guided Tours</title>
+  <meta name="description"
+    content="Custom expat relocation support, property investing, and guided travel scouting packages for Nicaragua and Central America. Vetted local connections.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playball&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/webp" href="assets/FAVICON.webp">
+</head>
+
+<body class="lenis lenis-smooth">
+
+  <!-- ==========================================
+       LOADER COMPONENT (Namu style)
+       ========================================== -->
+  <div class="loader_component" id="loader">
+    <div class="loader_content-wrapper">
+      <img src="assets/logo.png" alt="ZionNica Logo" class="loader_image" onerror="this.style.display='none';">
+      <div class="loader_image-overlay"></div>
+    </div>
+    <div class="loader_background"></div>
+  </div>
+
+  <div class="page-wrapper">
+
+    <!-- ==========================================
+         NAVBAR COMPONENT (Namu style)
+         ========================================== -->
+    <!-- ==========================================
+         NAVBAR COMPONENT (Namu style)
+         ========================================== -->
+    <div class="navbar_component" id="header">
+      <div class="navbar_container">
+        <a href="#" class="navbar_logo-link">
+          <img src="assets/logo.png" alt="Zion Tours Logo" class="navbar_logo"
+            onerror="this.style.display='none'; document.getElementById('logo-fallback-text').style.display='block';">
+          <span class="logo-text" id="logo-fallback-text"
+            style="display:none; color: var(--color-white); font-family: var(--font-heading); font-size: 1.5rem; font-weight: 800;">Zion<span>Nica</span></span>
+        </a>
+
+        <div class="navbar_menu-content" id="nav-menu">
+          <nav class="navbar_menu">
+            <a href="#" class="navbar_link">Home</a>
+            <a href="#about" class="navbar_link">Our Story</a>
+            <a href="#destinations" class="navbar_link">Regions</a>
+            <a href="#services" class="navbar_link">Consulting Packages</a>
+            <a href="#resources" class="navbar_link">Resources</a>
+            <a href="#contact" class="navbar_link">Contact</a>
+          </nav>
+          <a href="#contact" class="button is-small is-nav-cta">Book Consultation</a>
+        </div>
+
+        <button class="navbar_menu-button" id="mobile-menu-btn" aria-label="Toggle Menu">
+          <div class="menu-icon1">
+            <div class="menu-icon1_line-top"></div>
+            <div class="menu-icon1_line-middle">
+              <div class="menu-icon_line-middle-inner"></div>
+            </div>
+            <div class="menu-icon1_line-bottom"></div>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- ==========================================
+         HERO HEADER (Namu style)
+         ========================================== -->
+    <header class="section_home-header">
+      <div class="padding-global_header" style="position: relative; z-index: 5; width: 100%;">
+        <div class="home-header_content text-align-center">
+          <span class="section-tag" style="color: var(--color-amber); display: block; margin-bottom: 15px;">Travel •
+            Explore • Live Abroad</span>
+          <h1 class="header_heading">Explore Nicaragua <BR> With Confidence</h1>
+          <div class="container-600">
+            <p class="text-size-medium text-color-white">Personalized travel planning, relocation guidance, and local
+              expertise for travelers, retirees, investors, and future expats.</p>
+          </div>
+        </div>
+
+        <div class="button-group is-center" style="margin-bottom: 3.5rem;">
+          <a href="#contact" class="button is-alternate">Book Consultation</a>
+          <a href="#destinations" class="button is-secondary is-alternate is-icon">
+            <div class="link-icon_text">Explore Regions</div>
+            <div class="icon-embed-xsmall">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </div>
+          </a>
+        </div>
+
+
+      </div>
+  </div>
+
+  <div class="home-header_background-image-wrapper">
+    <div class="image-overlay-layer"></div>
+    <video autoplay muted loop playsinline class="home-header_background-video">
+      <source src="assets/videohero.mp4" type="video/mp4">
+    </video>
+  </div>
+  </header>
+
+  <!-- ==========================================
+         DESTINATION SEARCH BAR
+         ========================================== -->
+  <section class="section_destination-search">
+    <div class="search-bar_container">
+      <div class="search-bar_header">
+        <h2 class="search-bar_heading">Planning A Trip, Move, Or New Beginning?</h2>
+        <p class="search-bar_subheading">Search destinations, relocation tips, cost of living, retirement options...</p>
+      </div>
+      <div class="search-bar_content">
+        <form id="destination-search-form" class="search-bar_form">
+          <div class="search-bar_input-wrapper">
+            <input type="text" id="destination-search-input" class="search-bar_input"
+              placeholder="Search topics, guides..." required>
+            <button type="submit" class="search-bar_btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round" class="search-icon">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              SEARCH
+            </button>
+          </div>
+        </form>
+        <div class="search-bar_popular">
+          <span class="search-bar_popular-label">Popular Topics:</span>
+          <a href="#services" class="search-bar_popular-link">Travel Planning</a> •
+          <a href="#pathways" class="search-bar_popular-link">Retirement</a> •
+          <a href="#pathways" class="search-bar_popular-link">Relocation</a> •
+          <a href="#services" class="search-bar_popular-link">Investment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+         ABOUT SECTION (ZionNica style)
+         ========================================== -->
+  <section class="section_home-about" id="about">
+    <div class="padding-global">
+      <div class="container-large">
+        <div class="home-about_component">
+
+          <!-- Left Column -->
+          <div class="home-about_image-col">
+            <div class="home-about_image-container">
+              <img src="assets/file_00000000d8987207817512a110670c2a.png" loading="lazy"
+                alt="Meet Your Guide in Nicaragua" onerror="this.src='assets/dest-granada.png';">
+            </div>
+            <!-- Quote Card (Moved here under image) -->
+            <div class="about_quote-card">
+              <span class="about_quote-icon">“</span>
+              <p class="about_quote-text">Helping you explore Nicaragua with confidence through local knowledge and real
+                experience.</p>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="home-about_content-col">
+            <span class="about_small-label">MEET YOUR GUIDE</span>
+
+            <h2 class="about_heading">Years of Firsthand Experience, Not Just Travel Advice</h2>
+
+            <p class="about_paragraph">At ZionNica, we believe the best guidance comes from real experience. After years
+              of traveling throughout Central America and owning property in Nicaragua, we help travelers, retirees,
+              investors, and future expats make informed decisions with trusted local insight and personalized support.
+            </p>
+
+            <!-- Trust Highlights (Checklist) -->
+            <div class="about_checklist-container">
+
+              <!-- Row 1 -->
+              <div class="about_checklist-row">
+                <div class="about_checklist-check">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+                <span class="about_checklist-text">Property Owner in Nicaragua</span>
+              </div>
+
+              <!-- Row 2 -->
+              <div class="about_checklist-row">
+                <div class="about_checklist-check">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+                <span class="about_checklist-text">Extensive Regional Travel</span>
+              </div>
+
+              <!-- Row 3 -->
+              <div class="about_checklist-row">
+                <div class="about_checklist-check">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+                <span class="about_checklist-text">Trusted Local Network</span>
+              </div>
+
+              <!-- Row 4 -->
+              <div class="about_checklist-row">
+                <div class="about_checklist-check">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+                <span class="about_checklist-text">Personalized Consulting</span>
+              </div>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="about_buttons">
+              <a href="#contact" class="button_primary-about">Book Consultation</a>
+              <a href="#about" class="button_secondary-about">Our Story</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+         DESTINATIONS SECTION (Namu style)
+         ========================================== -->
+  <section class="section_destinations" id="destinations">
+    <div class="padding-global">
+      <div class="padding-section-large">
+        <div class="container-large">
+          <div class="destinations_top-content">
+            <h2 class="heading-style_subheading text-color-secondary-accent">DESTINATIONS</h2>
+
+            <div class="heading-line_wrapper">
+              <div class="heading-line_line"></div>
+              <h3 class="heading-style-60">Explore Our Regions</h3>
+              <div class="heading-line_line"></div>
+            </div>
+            <div class="max-width-large align-center">
+              <p class="text-size-medium">Immerse yourself in the allure of Central America as ZionNica presents a tapestry
+                of captivating destinations awaiting your discovery.</p>
+            </div>
+        </div>
+
+      </div>
+
+      <div class="container-full">
+        <div class="destinations_component">
+          <!-- Custom Region Slider Slider -->
+          <div class="destinations_slider_container" id="dest-slider-container">
+            <div class="destinations_slider_track" id="dest-slider-track">
+
+              <!-- Region 1: Beach Escapes -->
+              <div class="destinations_slide">
+                <div class="destinations_slide-link-block">
+                  <div class="destinations_image-wrapper">
+                    <div class="destinations_image-overlay"></div>
+                    <img src="assets/beach_escapes.png" alt="Beach Escapes" class="destinations_image">
+                  </div>
+                  <div class="destinations_text-content">
+                    <div class="heading-style-96">Beach Escapes</div>
+                    <div class="text-size-regular">Discover Nicaragua's stunning coastline, golden sunsets, and
+                      laid-back beach towns. From surfing adventures to peaceful oceanfront retreats, experience the
+                      perfect blend of relaxation and exploration.</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Region 2: Colonial Cities -->
+              <div class="destinations_slide">
+                <div class="destinations_slide-link-block">
+                  <div class="destinations_image-wrapper">
+                    <div class="destinations_image-overlay"></div>
+                    <img src="assets/colonial_cities.png" alt="Colonial Cities" class="destinations_image">
+                  </div>
+                  <div class="destinations_text-content">
+                    <div class="heading-style-96">Colonial Cities</div>
+                    <div class="text-size-regular">Walk through vibrant streets filled with history, culture, and
+                      architecture. Explore charming plazas, local markets, cathedrals, and authentic experiences
+                      that showcase Nicaragua's rich heritage.</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Region 3: Island Getaways -->
+              <div class="destinations_slide">
+                <div class="destinations_slide-link-block">
+                  <div class="destinations_image-wrapper">
+                    <div class="destinations_image-overlay"></div>
+                    <img src="assets/island_getaways.png" alt="Island Getaways" class="destinations_image">
+                  </div>
+                  <div class="destinations_text-content">
+                    <div class="heading-style-96">Island Getaways</div>
+                    <div class="text-size-regular">Escape to tranquil islands surrounded by crystal-clear waters,
+                      lush scenery, and authentic local culture. Perfect for travelers seeking peace, beauty, and
+                      unique experiences.</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Region 4: Volcano Adventures -->
+              <div class="destinations_slide">
+                <div class="destinations_slide-link-block">
+                  <div class="destinations_image-wrapper">
+                    <div class="destinations_image-overlay"></div>
+                    <img src="assets/volcano_adventures.png" alt="Volcano Adventures" class="destinations_image">
+                  </div>
+                  <div class="destinations_text-content">
+                    <div class="heading-style-96">Volcano Adventures</div>
+                    <div class="text-size-regular">Experience breathtaking volcanic landscapes, scenic hiking
+                      trails, crater viewpoints, and unforgettable outdoor adventures in some of Central America's
+                      most remarkable natural settings.</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Region 5: Nature & Wildlife -->
+              <div class="destinations_slide">
+                <div class="destinations_slide-link-block">
+                  <div class="destinations_image-wrapper">
+                    <div class="destinations_image-overlay"></div>
+                    <img src="destination iamges\05.jpg" alt="Nature & Wildlife" class="destinations_image">
+                  </div>
+                  <div class="destinations_text-content">
+                    <div class="heading-style-96">Nature & Wildlife</div>
+                    <div class="text-size-regular">Explore untouched rainforests, diverse wildlife, hidden
+                      waterfalls, and extraordinary natural beauty. Connect with nature through immersive
+                      eco-friendly experiences.</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Region 6: Retirement Discovery Tours -->
+              <div class="destinations_slide">
+                <div class="destinations_slide-link-block">
+                  <div class="destinations_image-wrapper">
+                    <div class="destinations_image-overlay"></div>
+                    <img src="assets/retirement_tours.png" alt="Retirement Discovery Tours" class="destinations_image">
+                  </div>
+                  <div class="destinations_text-content">
+                    <div class="heading-style-96">Retirement Discovery Tours</div>
+                    <div class="text-size-regular">Gain firsthand insight into life in Nicaragua. Explore
+                      communities, healthcare options, cost of living, and lifestyle opportunities designed for
+                      retirees seeking a better quality of life.</div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="destinations_arrow is-left" id="dest-prev-btn" aria-label="Previous Slide">
+              <div class="destinations_arrow-icon">
+                <svg width="100%" height="100%" viewBox="0 0 16 16" fill="none">
+                  <path
+                    d="M3.31066 8.75001L9.03033 14.4697L7.96967 15.5303L0.439339 8.00001L7.96967 0.469676L9.03033 1.53034L3.31066 7.25001L15.5 7.25L15.5 8.75L3.31066 8.75001Z"
+                    fill="currentColor" />
+                </svg>
+              </div>
+            </button>
+            <button class="destinations_arrow is-right" id="dest-next-btn" aria-label="Next Slide">
+              <div class="destinations_arrow-icon">
+                <svg width="100%" height="100%" viewBox="0 0 16 16" fill="none">
+                  <path
+                    d="M12.6893 7.25L6.96967 1.53033L8.03033 0.469666L15.5607 8L8.03033 15.5303L6.96967 14.4697L12.6893 8.75H0.5V7.25H12.6893Z"
+                    fill="currentColor" />
+                </svg>
+              </div>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+         ITINERARIES / SERVICES SECTION (Namu style)
+         ========================================== -->
+  <section class="section_home-itineraries background-neutral-accent" id="services">
+    <div class="padding-global">
+      <div class="container-large">
+        <div class="padding-section-large">
+          <div class="home-itineraries_component">
+            <div class="heading2col-wrapper">
+              <div class="heading2col_content is-first-col">
+                <span class="section-tag" style="color: var(--color-amber); display: block; margin-bottom: 8px;">What We
+                  Help With</span>
+                <h3 class="heading-style-64">Discover Our Consulting & Scouting Packages</h3>
+              </div>
+              <div class="heading2col_content">
+                <p class="text-size-medium">At ZionNica, we specialize in creating custom travel itineraries
+                  and dedicated lifestyle consultations. We connect you with local networks to help you transition
+                  smoothly, whether visiting or choosing to reside abroad.</p>
+              </div>
+            </div>
+
+
+            <div class="itineraries-slide_component">
+              <div class="itineraries-slide_container" id="itinerary-slider-container">
+                <div class="itineraries-slide_track" id="itinerary-slider-track">
+
+                  <!-- Service 1 -->
+                  <div class="itineraries-slide_slide">
+                    <div class="home-itineraries_item">
+                      <span class="service-index">01</span>
+                      <h4 class="heading-style-h4">Travel Planning</h4>
+                      <p>Custom itinerary development, coordinating beachside lodging, flight transport, local dining,
+                        and safety logistics recommendations.</p>
+                      <div class="button-group">
+                        <a href="#contact" class="button is-link is-icon">
+                          <div class="text-size-regular">Enquire Now</div>
+                          <div class="icon-embed-xxsmall">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="5" y1="12" x2="19" y2="12"></line>
+                              <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Service 2 -->
+                  <div class="itineraries-slide_slide">
+                    <div class="home-itineraries_item">
+                      <span class="service-index">02</span>
+                      <h4 class="heading-style-h4">Guided Experiences</h4>
+                      <p>Private local guides for property tours, city walkabouts, surfing excursions, active volcano
+                        hikes, and cultural events.</p>
+                      <div class="button-group">
+                        <a href="#contact" class="button is-link is-icon">
+                          <div class="text-size-regular">Enquire Now</div>
+                          <div class="icon-embed-xxsmall">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="5" y1="12" x2="19" y2="12"></line>
+                              <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Service 3 -->
+                  <div class="itineraries-slide_slide">
+                    <div class="home-itineraries_item">
+                      <span class="service-index">03</span>
+                      <h4 class="heading-style-h4">Relocation Guidance</h4>
+                      <p>Personalized consulting regarding cost of living, neighborhood profiling, legal connections for
+                        residency status, and banking.</p>
+                      <div class="button-group">
+                        <a href="#contact" class="button is-link is-icon">
+                          <div class="text-size-regular">Enquire Now</div>
+                          <div class="icon-embed-xxsmall">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="5" y1="12" x2="19" y2="12"></line>
+                              <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Service 4 -->
+                  <div class="itineraries-slide_slide">
+                    <div class="home-itineraries_item">
+                      <span class="service-index">04</span>
+                      <h4 class="heading-style-h4">Retirement Consulting</h4>
+                      <p>Navigating pensionado status, healthcare facilities, expat hubs, safety standards, and tax
+                        incentives for retirees.</p>
+                      <div class="button-group">
+                        <a href="#contact" class="button is-link is-icon">
+                          <div class="text-size-regular">Enquire Now</div>
+                          <div class="icon-embed-xxsmall">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="5" y1="12" x2="19" y2="12"></line>
+                              <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Service 5 -->
+                  <div class="itineraries-slide_slide">
+                    <div class="home-itineraries_item">
+                      <span class="service-index">05</span>
+                      <h4 class="heading-style-h4">Investment Insights</h4>
+                      <p>Connecting with real estate professionals, exploring land purchases, business opportunities,
+                        and asset protection strategies.</p>
+                      <div class="button-group">
+                        <a href="#contact" class="button is-link is-icon">
+                          <div class="text-size-regular">Enquire Now</div>
+                          <div class="icon-embed-xxsmall">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="5" y1="12" x2="19" y2="12"></line>
+                              <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Service 6 -->
+                  <div class="itineraries-slide_slide">
+                    <div class="home-itineraries_item">
+                      <span class="service-index">06</span>
+                      <h4 class="heading-style-h4">Virtual Consultations</h4>
+                      <p>One-on-one video calls to answer your questions, outline timelines, review safety profiles, and
+                        connect you with local experts.</p>
+                      <div class="button-group">
+                        <a href="#contact" class="button is-link is-icon">
+                          <div class="text-size-regular">Enquire Now</div>
+                          <div class="icon-embed-xxsmall">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                              <line x1="5" y1="12" x2="19" y2="12"></line>
+                              <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Controls -->
+              <button class="itineraries-slide_arrow is-left" id="itinerary-prev-btn" aria-label="Previous Slide">
+                <div class="itineraries-slide_arrow-icon">
+                  <svg width="100%" height="100%" viewBox="0 0 16 16" fill="none">
+                    <path
+                      d="M3.31066 8.75001L9.03033 14.4697L7.96967 15.5303L0.439339 8.00001L7.96967 0.469676L9.03033 1.53034L3.31066 7.25001L15.5 7.25L15.5 8.75L3.31066 8.75001Z"
+                      fill="currentColor" />
+                  </svg>
+                </div>
+              </button>
+              <button class="itineraries-slide_arrow is-right" id="itinerary-next-btn" aria-label="Next Slide">
+                <div class="itineraries-slide_arrow-icon">
+                  <svg width="100%" height="100%" viewBox="0 0 16 16" fill="none">
+                    <path
+                      d="M12.6893 7.25L6.96967 1.53033L8.03033 0.469666L15.5607 8L8.03033 15.5303L6.96967 14.4697L12.6893 8.75H0.5V7.25H12.6893Z"
+                      fill="currentColor" />
+                  </svg>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       WHY NICARAGUA SECTION
+       ========================================== -->
+  <section class="section_why-nicaragua" id="why-nicaragua">
+    <div class="padding-global">
+      <div class="container-large">
+        <div class="title-area mb-20 text-center" style="margin-bottom: 50px; text-align: center;">
+          <span class="sub-title"
+            style="font-family: 'Playball', cursive; font-size: 2.25rem; color: var(--color-amber); display: block; margin-bottom: 5px; text-align: center;">Why
+            Nicaragua?</span>
+          <h2 class="sec-title"
+            style="font-family: var(--font-heading); font-size: 2.75rem; color: var(--color-navy); font-weight: 800; text-align: center;">
+            Why Choose Nicaragua?</h2>
+        </div>
+
+        <div class="why-nicaragua_grid">
+
+          <!-- Benefit 1 -->
+          <div class="why-nicaragua_card">
+            <div class="why-nicaragua_icon">
+              <i class="fa-solid fa-wallet"></i>
+            </div>
+            <h4>Lower Cost of Living</h4>
+            <p>Enjoy a high quality of life for a fraction of the cost in North America or Europe, from fresh local
+              dining to housing, utilities, and domestic services.</p>
+          </div>
+
+          <!-- Benefit 2 -->
+          <div class="why-nicaragua_card">
+            <div class="why-nicaragua_icon">
+              <i class="fa-solid fa-sun"></i>
+            </div>
+            <h4>Warm Climate</h4>
+            <p>Experience endless summer weather, warm tropical ocean waters, gentle breezes, and year-round sunshine
+              perfect for an active outdoor lifestyle.</p>
+          </div>
+
+          <!-- Benefit 3 -->
+          <div class="why-nicaragua_card">
+            <div class="why-nicaragua_icon">
+              <i class="fa-solid fa-tree"></i>
+            </div>
+            <h4>Beautiful Beaches & Nature</h4>
+            <p>From world-class surf breaks and pristine Pacific beaches to dramatic volcanoes, deep crater lakes, and
+              lush tropical forests right at your doorstep.</p>
+          </div>
+
+          <!-- Benefit 4 -->
+          <div class="why-nicaragua_card">
+            <div class="why-nicaragua_icon">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h4>Growing Expat Communities</h4>
+            <p>Connect with established, welcoming networks of retirees, remote workers, property owners, and creative
+              entrepreneurs from all over the world.</p>
+          </div>
+
+          <!-- Benefit 5 -->
+          <div class="why-nicaragua_card">
+            <div class="why-nicaragua_icon">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h4>Investment Opportunities</h4>
+            <p>Position yourself in one of Central America's fastest-growing destinations, with strong potential in real
+              estate, tourism, boutique hospitality, and local businesses.</p>
+          </div>
+
+          <!-- Benefit 6 -->
+          <div class="why-nicaragua_card">
+            <div class="why-nicaragua_icon">
+              <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <h4>Relaxed Lifestyle</h4>
+            <p>Embrace a slower, more intentional pace of life. Focus on wellness, nature, community, and enjoying
+              life's simple pleasures without the daily rush.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ==========================================
+         TESTIMONIALS SECTION (Premium Swiper Style)
+         ========================================== -->
+  <section class="testi-area overflow-hidden space shape-mockup-wrap" id="testi-sec">
+    <div class="container-fluid p-0">
+      <div class="title-area mb-20 text-center" style="margin-bottom: 40px; text-align: center;">
+        <span class="sub-title text-anime-style-2"
+          style="font-family: 'Playball', cursive; font-size: 2.25rem; color: var(--color-amber); display: block; margin-bottom: 5px; text-align: center;">Testimonial</span>
+        <h2 class="sec-title text-anime-style-3"
+          style="font-family: var(--font-heading); font-size: 2.75rem; color: var(--color-navy); font-weight: 800; text-align: center;">
+          What Client Say About us</h2>
+      </div>
+
+      <div class="slider-area">
+        <div class="swiper th-slider testiSlider1 has-shadow" id="testiSlider1">
+          <div class="swiper-wrapper">
+
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+              <div class="testi-card">
+                <div class="testi-card_wrapper">
+                  <div class="testi-card_profile">
+                    <div class="testi-card_avater">
+                      <img
+                        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80"
+                        alt="Andrew Simon">
+                    </div>
+                    <div class="media-body">
+                      <h3 class="box-title">Andrew Simon</h3>
+                      <span class="testi-card_desig">Traveller</span>
+                    </div>
+                  </div>
+                  <div class="testi-card_review">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="testi-card_text">“A home that perfectly blends sustainability with luxury until I discovered
+                  Ecoland Residence. From the moment I stepped into this community, I knew it was where I wanted to
+                  live. The commitment to eco-friendly living”</p>
+                <div class="testi-card-quote">”</div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+              <div class="testi-card">
+                <div class="testi-card_wrapper">
+                  <div class="testi-card_profile">
+                    <div class="testi-card_avater">
+                      <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80"
+                        alt="Alex Jordan">
+                    </div>
+                    <div class="media-body">
+                      <h3 class="box-title">Alex Jordan</h3>
+                      <span class="testi-card_desig">Traveller</span>
+                    </div>
+                  </div>
+                  <div class="testi-card_review">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="testi-card_text">“A home that perfectly blends sustainability with luxury until I discovered
+                  Ecoland Residence. From the moment I stepped into this community, I knew it was where I wanted to
+                  live. The commitment to eco-friendly living”</p>
+                <div class="testi-card-quote">”</div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide">
+              <div class="testi-card">
+                <div class="testi-card_wrapper">
+                  <div class="testi-card_profile">
+                    <div class="testi-card_avater">
+                      <img
+                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80"
+                        alt="Maria Doe">
+                    </div>
+                    <div class="media-body">
+                      <h3 class="box-title">Maria Doe</h3>
+                      <span class="testi-card_desig">Traveller</span>
+                    </div>
+                  </div>
+                  <div class="testi-card_review">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="testi-card_text">“A home that perfectly blends sustainability with luxury until I discovered
+                  Ecoland Residence. From the moment I stepped into this community, I knew it was where I wanted to
+                  live. The commitment to eco-friendly living”</p>
+                <div class="testi-card-quote">”</div>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="swiper-slide">
+              <div class="testi-card">
+                <div class="testi-card_wrapper">
+                  <div class="testi-card_profile">
+                    <div class="testi-card_avater">
+                      <img
+                        src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80"
+                        alt="Andrew Simon">
+                    </div>
+                    <div class="media-body">
+                      <h3 class="box-title">Andrew Simon</h3>
+                      <span class="testi-card_desig">Traveller</span>
+                    </div>
+                  </div>
+                  <div class="testi-card_review">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="testi-card_text">“A home that perfectly blends sustainability with luxury until I discovered
+                  Ecoland Residence. From the moment I stepped into this community, I knew it was where I wanted to
+                  live. The commitment to eco-friendly living”</p>
+                <div class="testi-card-quote">”</div>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="swiper-slide">
+              <div class="testi-card">
+                <div class="testi-card_wrapper">
+                  <div class="testi-card_profile">
+                    <div class="testi-card_avater">
+                      <img
+                        src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80"
+                        alt="Alex Jordan">
+                    </div>
+                    <div class="media-body">
+                      <h3 class="box-title">Alex Jordan</h3>
+                      <span class="testi-card_desig">Traveller</span>
+                    </div>
+                  </div>
+                  <div class="testi-card_review">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="testi-card_text">“A home that perfectly blends sustainability with luxury until I discovered
+                  Ecoland Residence. From the moment I stepped into this community, I knew it was where I wanted to
+                  live. The commitment to eco-friendly living”</p>
+                <div class="testi-card-quote">”</div>
+              </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="swiper-slide">
+              <div class="testi-card">
+                <div class="testi-card_wrapper">
+                  <div class="testi-card_profile">
+                    <div class="testi-card_avater">
+                      <img
+                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80"
+                        alt="Maria Doe">
+                    </div>
+                    <div class="media-body">
+                      <h3 class="box-title">Maria Doe</h3>
+                      <span class="testi-card_desig">Traveller</span>
+                    </div>
+                  </div>
+                  <div class="testi-card_review">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="testi-card_text">“A home that perfectly blends sustainability with luxury until I discovered
+                  Ecoland Residence. From the moment I stepped into this community, I knew it was where I wanted to
+                  live. The commitment to eco-friendly living”</p>
+                <div class="testi-card-quote">”</div>
+              </div>
+            </div>
+
+            <!-- Slide 7 -->
+            <div class="swiper-slide">
+              <div class="testi-card">
+                <div class="testi-card_wrapper">
+                  <div class="testi-card_profile">
+                    <div class="testi-card_avater">
+                      <img
+                        src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&h=150&q=80"
+                        alt="Angelina Rose">
+                    </div>
+                    <div class="media-body">
+                      <h3 class="box-title">Angelina Rose</h3>
+                      <span class="testi-card_desig">Traveller</span>
+                    </div>
+                  </div>
+                  <div class="testi-card_review">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="testi-card_text">“A home that perfectly blends sustainability with luxury until I discovered
+                  Ecoland Residence. From the moment I stepped into this community, I knew it was where I wanted to
+                  live. The commitment to eco-friendly living”</p>
+                <div class="testi-card-quote">”</div>
+              </div>
+            </div>
+
+            <!-- Slide 8 -->
+            <div class="swiper-slide">
+              <div class="testi-card">
+                <div class="testi-card_wrapper">
+                  <div class="testi-card_profile">
+                    <div class="testi-card_avater">
+                      <img
+                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80"
+                        alt="Maria Doe">
+                    </div>
+                    <div class="media-body">
+                      <h3 class="box-title">Maria Doe</h3>
+                      <span class="testi-card_desig">Traveller</span>
+                    </div>
+                  </div>
+                  <div class="testi-card_review">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="testi-card_text">“A home that perfectly blends sustainability with luxury until I discovered
+                  Ecoland Residence. From the moment I stepped into this community, I knew it was where I wanted to
+                  live. The commitment to eco-friendly living”</p>
+                <div class="testi-card-quote">”</div>
+              </div>
+            </div>
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+        <!-- Swiper Navigation Arrows -->
+        <button class="testi-swiper-button-prev" aria-label="Previous Testimonials"><i
+            class="fa-solid fa-chevron-left"></i></button>
+        <button class="testi-swiper-button-next" aria-label="Next Testimonials"><i
+            class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+
+    <!-- Decorative background elements (vector paths, no broken image links) -->
+    <div class="shape-mockup d-none d-xl-block"
+      style="right: 2%; bottom: 5%; position: absolute; z-index: 1; pointer-events: none; opacity: 0.15;">
+      <svg width="250" height="200" viewBox="0 0 250 200" fill="none">
+        <path d="M10 80 C 80 10, 120 180, 240 100" stroke="#C05102" stroke-width="3" stroke-dasharray="10 5"
+          fill="none" />
+        <path d="M240 100 L 230 90 M 240 100 L 235 112" stroke="#C05102" stroke-width="3" />
+      </svg>
+    </div>
+    <div class="shape-mockup movingX d-none d-xl-block"
+      style="top: 20%; left: 3%; position: absolute; z-index: 1; pointer-events: none; opacity: 0.2;">
+      <svg width="120" height="80" viewBox="0 0 120 80" fill="none">
+        <path d="M10 60 C 40 40, 70 50, 100 20" stroke="#C05102" stroke-width="2" stroke-dasharray="6 4" fill="none" />
+        <g transform="translate(95, 10) rotate(-25)">
+          <path d="M0 10 L 20 10 L 25 0 L 15 10 L 25 15 L 20 10 Z" fill="#C05102" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==========================================
+         PARTNER WITH US / PATHWAYS SECTION (Namu style)
+         ========================================== -->
+  <section class="section_how-it-works" id="pathways">
+    <div class="padding-global">
+      <div class="container-large">
+        <div class="padding-section-large">
+          <div class="how-it-works_component">
+
+            <!-- Left side content (40% width) -->
+            <div class="how-it-works_left">
+              <span class="section-tag" style="color: var(--color-amber); display: block; margin-bottom: 12px;">START
+                YOUR JOURNEY</span>
+              <h2 class="heading-style-60"
+                style="font-family: var(--font-heading); margin-bottom: 20px; font-size: 2.75rem; color: var(--color-navy);">
+                How Does It Work?</h2>
+              <p class="text-size-medium" style="margin-bottom: 25px; line-height: 1.6; color: var(--color-text-dark);">
+                Whether you're planning a trip, exploring retirement opportunities, or considering a move to Nicaragua,
+                ZionNica provides personalized guidance every step of the way. We help you make informed decisions with
+                trusted local insight and firsthand experience.</p>
+              <a href="#contact" class="button" style="border: none; display: inline-block;">Book Consultation</a>
+            </div>
+
+            <!-- Right side timeline (60% width) -->
+            <div class="how-it-works_timeline-wrapper">
+              <!-- Vertical progress bar -->
+              <div class="timeline_progress-bar">
+                <div class="timeline_progress-fill" id="timeline-fill"></div>
+              </div>
+
+              <!-- Steps list -->
+              <div class="timeline_steps">
+
+                <!-- Step 1 -->
+                <div class="timeline_step" id="step-1">
+                  <div class="timeline_node">1</div>
+                  <div class="timeline_content">
+                    <h3 class="timeline_step-title">Schedule Your Consultation</h3>
+                    <p class="timeline_step-desc">Tell us about your travel plans, retirement goals, relocation
+                      interests, or investment objectives. We'll discuss your needs and answer your initial questions.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="timeline_step" id="step-2">
+                  <div class="timeline_node">2</div>
+                  <div class="timeline_content">
+                    <h3 class="timeline_step-title">Receive Personalized Guidance</h3>
+                    <p class="timeline_step-desc">Based on your goals, we provide tailored recommendations, destination
+                      insights, local resources, and practical guidance designed specifically for your situation.</p>
+                  </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="timeline_step" id="step-3">
+                  <div class="timeline_node">3</div>
+                  <div class="timeline_content">
+                    <h3 class="timeline_step-title">Connect With Trusted Local Resources</h3>
+                    <p class="timeline_step-desc">Gain access to our network of trusted professionals, including
+                      realtors, attorneys, business owners, expatriates, and local experts throughout Nicaragua.</p>
+                  </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="timeline_step" id="step-4">
+                  <div class="timeline_node">4</div>
+                  <div class="timeline_content">
+                    <h3 class="timeline_step-title">Explore With Confidence</h3>
+                    <p class="timeline_step-desc">Travel, relocate, invest, or retire knowing you have reliable local
+                      support, valuable connections, and expert guidance throughout your journey.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section class="section_resources" id="resources">
+    <div class="padding-global">
+      <div class="resources_header-wrapper">
+        <div class="resources_header-left">
+          <span class="resources_tagline">TRAVEL RESOURCES</span>
+          <h2 class="resources_heading">Expert Guides & Resources <br>for Smarter Travel Decisions</h2>
+        </div>
+        <div class="resources_header-right">
+          <p class="resources_description">Discover practical travel guides, relocation insights, destination tips, and expert advice to help you explore Nicaragua and Central America with confidence.</p>
+          <a href="#contact" class="button_secondary-about" style="border-width: 2px; margin-top: 15px; display: inline-flex; align-items: center; gap: 8px;">
+            <span>View All Resources</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="resources_grid">
+        
+        <!-- Card 1 -->
+        <article class="resource_card">
+          <div class="resource_image-wrapper">
+            <img src="blog-image/01.jpg" alt="Granada Colonial Streets" loading="lazy">
+          </div>
+          <div class="resource_content">
+            <div class="resource_meta-row">
+              <span class="resource_category">Travel Guide</span>
+              <time class="resource_date" datetime="2026-08">August 2026</time>
+            </div>
+            <h3 class="resource_card-title">First-Time Travel Guide <br>to Nicaragua</h3>
+            <p class="resource_card-desc">Everything you need to know before visiting Nicaragua, from transportation and safety to local culture and must-see destinations.</p>
+            <a href="#contact" class="resource_btn">
+              Read More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="resource_card">
+          <div class="resource_image-wrapper">
+            <img src="blog-image/02.jpg" alt="Expat Beach Lifestyle in Nicaragua" loading="lazy">
+          </div>
+          <div class="resource_content">
+            <div class="resource_meta-row">
+              <span class="resource_category">Relocation</span>
+              <time class="resource_date" datetime="2026-08">August 2026</time>
+            </div>
+            <h3 class="resource_card-title">Thinking About Living <br>in Nicaragua?</h3>
+            <p class="resource_card-desc">Explore the cost of living, residency options, healthcare, and everyday life before making your move.</p>
+            <a href="#contact" class="resource_btn">
+              Read More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="resource_card">
+          <div class="resource_image-wrapper">
+            <img src="blog-image/luxury villa central america.jpg" alt="Property Investment in Nicaragua" loading="lazy">
+          </div>
+          <div class="resource_content">
+            <div class="resource_meta-row">
+              <span class="resource_category">Investment</span>
+              <time class="resource_date" datetime="2026-08">August 2026</time>
+            </div>
+            <h3 class="resource_card-title">Property Investment <br>Opportunities</h3>
+            <p class="resource_card-desc">Learn about popular investment regions, local property insights, and what to consider before buying in Nicaragua.</p>
+            <a href="#contact" class="resource_btn">
+              Read More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+         FOOTER CTA SECTION (Above Footer)
+         ========================================== -->
+  <section class="section_footer-cta">
+    <div class="footer-cta_overlay"></div>
+    <div class="padding-global">
+      <div class="container-medium">
+        <div class="footer-cta_content text-align-center">
+          <h2 class="footer-cta_heading">Ready To Explore Nicaragua With Confidence?</h2>
+          <div class="spacer-small"></div>
+          <p class="footer-cta_paragraph">Whether you're planning your next adventure, considering retirement abroad, or
+            exploring new investment opportunities, ZionNica provides the local insight and trusted guidance you need
+            every step of the way.</p>
+          <div class="spacer-medium"></div>
+          <a href="#contact" class="button is-alternate">Schedule A Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+         FOOTER (Namu style)
+         ========================================== -->
+  <footer class="footer">
+    <div class="container-large">
+
+      <!-- Footer Newsletter Bar (Top inside footer) -->
+      <div class="footer_newsletter-bar">
+        <h3 class="footer_newsletter-heading">Get Updated The Latest Newsletter</h3>
+        <form id="footer-newsletter-form" class="footer_newsletter-pill-group">
+          <input type="email" class="footer_newsletter-pill-input" placeholder="Enter Email" required
+            aria-label="Newsletter email">
+          <button type="submit" class="footer_newsletter-pill-btn">
+            Subscribe Now
+            <svg class="paper-plane-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2.5" style="margin-left: 5px;">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <!-- Footer Columns (4 Columns layout) -->
+      <div class="footer-top">
+
+        <!-- Column 1: About ZionNica & Socials -->
+        <div class="footer-column">
+          <div class="logo-wrapper" style="margin-bottom: 1.5rem;">
+            <img src="assets/logo.png" alt="ZionNica Logo" class="navbar_logo" onerror=" this.style.display='none' ;
+              document.getElementById('footer-logo-fallback-text').style.display='block' ;">
+
+          </div>
+          <p class="footer-desc">Helping travelers, retirees, investors, and aspiring expats confidently explore
+            Nicaragua and Central America through personalized travel planning, relocation guidance, and trusted local
+            connections.</p>
+          <div class="footer_social-circles">
+            <a href="#" aria-label="Facebook" class="social-circle"><svg width="14" height="14" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.95z" />
+              </svg></a>
+            <a href="#" aria-label="Twitter" class="social-circle"><svg width="14" height="14" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+              </svg></a>
+            <a href="#" aria-label="LinkedIn" class="social-circle"><svg width="14" height="14" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg></a>
+            <a href="#" aria-label="WhatsApp" class="social-circle"><svg width="14" height="14" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm6.59-4.846c1.6.95 2.772 1.486 4.67 1.487 5.425.002 9.845-4.415 9.848-9.84.002-2.628-1.01-5.1-2.86-6.953C16.398 1.997 13.93 1.002 11.9 1.002c-5.433 0-9.854 4.417-9.856 9.843-.001 1.957.513 3.328 1.47 4.93L2.52 21.46l4.127-1.306z" />
+              </svg></a>
+            <a href="#" aria-label="Instagram" class="social-circle"><svg width="14" height="14" fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+              </svg></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links (chevron arrow prefixes) -->
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul class="footer-chevron-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#destinations">Regions</a></li>
+            <li><a href="#services">Consulting Packages</a></li>
+            <li><a href="#pathways">Expats & Investors</a></li>
+            <li><a href="#contact">Resources</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Get In Touch -->
+        <div class="footer-column">
+          <h4>Get In Touch</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <div class="contact-icon-circle">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+              </div>
+              <div class="contact-text-wrapper">
+                <span class="contact-label">Email Us</span>
+                <a href="mailto:zionnicaragua@gmail.com" class="contact-value">zionnicaragua@gmail.com</a>
+              </div>
+            </li>
+            <li>
+              <div class="contact-icon-circle">
+                <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+              </div>
+              <div class="contact-text-wrapper">
+                <span class="contact-label">Our Office</span>
+                <span class="contact-value" style="color: rgba(255, 255, 255, 0.75);">Nicaragua & Central America</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Instagram Post (Travel Gallery Grid) -->
+        <div class="footer-column">
+          <h4>Instagram Post</h4>
+          <div class="footer_gallery-grid">
+            <div class="gallery-item"><img src="assets/dest-granada.png" alt="Granada, Nicaragua"></div>
+            <div class="gallery-item"><img src="assets/dest-sanjuan.png" alt="San Juan del Sur, Nicaragua"></div>
+            <div class="gallery-item"><img src="assets/dest-ometepe.png" alt="Ometepe Island, Nicaragua"></div>
+            <div class="gallery-item"><img src="assets/volcano_adventures.png" alt="Volcano boarding, Nicaragua"></div>
+            <div class="gallery-item"><img src="assets/beach_escapes.png" alt="Popoyo beaches, Nicaragua"></div>
+            <div class="gallery-item"><img src="assets/colonial_cities.png" alt="Leon colonial city, Nicaragua"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer_bottom-bar">
+        <p>&copy; 2026 ZionNica. All Rights Reserved.</p>
+        <div class="footer_bottom-right">
+          <div class="footer_payment-badges" style="display: flex; gap: 12px; align-items: center; margin-right: 15px;">
+            <span
+              style="font-size: 0.8rem; color: rgba(255, 255, 255, 0.5); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">We
+              Accept</span>
+            <img src="assets/cards.png" alt="Payment Methods" style="height: 28px; width: auto; object-fit: contain;">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  </div>
+
+  <!-- Submission Modal -->
+  <div id="modal-overlay"
+    style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(12, 28, 48, 0.6); backdrop-filter: blur(5px); z-index: 2000; align-items: center; justify-content: center;">
+    <div
+      style="background: var(--color-white); padding: 3rem; border-radius: 16px; max-width: 500px; width: 90%; text-align: center; box-shadow: 0 16px 48px rgba(0,0,0,0.2);">
+      <div
+        style="width: 60px; height: 60px; background: hsla(145, 32%, 22%, 0.1); color: var(--color-green); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.5rem auto;">
+        ✓</div>
+      <h3 style="font-family: var(--font-heading); font-size: 1.75rem; color: var(--color-navy); margin-bottom: 1rem;">
+        Message Sent!</h3>
+      <p style="color: var(--color-text-muted); margin-bottom: 2rem;" id="modal-message">Thank you for reaching out. We
+        will get back to you at zionnicaragua@gmail.com within 24 hours.</p>
+      <button class="button" onclick="document.getElementById('modal-overlay').style.display = 'none';"
+        style="border: none; width: 100%;">Close</button>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top-btn" id="back-to-top" aria-label="Back to Top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Custom Interactive Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
