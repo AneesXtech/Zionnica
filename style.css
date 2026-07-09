@@ -174,6 +174,8 @@ img {
 .page-wrapper {
   position: relative;
   width: 100%;
+  overflow-x: hidden;
+  /* Prevent horizontal scroll leak on iOS Safari */
 }
 
 .container-large {
@@ -2661,13 +2663,17 @@ textarea.form-control {
     padding-right: 0;
   }
 
+  section#destinations {
+    padding: 60px 10px;
+  }
+
   /* Navbar Mobile Hamburger overlay */
   .navbar_menu-content {
     position: fixed;
     top: 0;
     right: -100%;
-    width: 80%;
-    max-width: 320px;
+    width: 100%;
+    max-width: 100%;
     height: 100vh;
     background-color: var(--color-navy);
     flex-direction: column;
@@ -2779,6 +2785,26 @@ textarea.form-control {
 
   .footer_newsletter-pill-group {
     max-width: 100%;
+    flex-direction: column;
+    /* Stack input and button vertically */
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    gap: 12px;
+  }
+
+  .footer_newsletter-pill-input {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 30px;
+    padding: 14px 20px;
+  }
+
+  .footer_newsletter-pill-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 14px 24px;
   }
 
   .footer_bottom-bar {
